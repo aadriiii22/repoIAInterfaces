@@ -1,0 +1,17 @@
+{
+  "name": "di-rt",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Curso Desarrollo de Interfaces 2.0: React + Tauri. Conceptos, apuntes de sesión y repositorios de código ejecutable.",
+  "engines": {
+    "node": ">=24"
+  },
+  "license": "CC-BY-4.0",
+  "devDependencies": {
+    "@types/node": "^24.19.1"
+  },
+  "dependencies": {
+    "json-server": "^0.17.4"
+  }
+}
